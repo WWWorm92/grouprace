@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+build/
+dist/
+.idea/
+backup/
+*.spec.bak
+*.log
+*.tmp
+*.xlsx
